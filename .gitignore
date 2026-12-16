@@ -1,0 +1,8 @@
+node_modules/
+.mastra/
+dist/
+.env
+*.db
+*.db-*
+data/
+.agent-shell/

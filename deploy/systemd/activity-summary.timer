@@ -1,0 +1,11 @@
+[Unit]
+Description=Run the activity summary once a day
+
+[Timer]
+# Summarizes the previous day; runs shortly after midnight, or on next boot/login if missed.
+OnCalendar=*-*-* 00:15:00
+Persistent=true
+RandomizedDelaySec=5min
+
+[Install]
+WantedBy=timers.target
